@@ -1,0 +1,51 @@
+azonosito;szint;kategoria;kerdes;A;B;C;D;helyes;pont
+1;1;Pszichológia;Milyen emberre mondják, hogy empatikus?;Mozgékony;Megértő;Határozatlan;Gonosz;B;100
+2;1;Földrajz;Melyik országban van Salzburg?;Svájc;Németország;Olaszország;Ausztria;D;100
+3;1;Rajzfilm;Hogy hívják Mézga Géza feleségét?;Paula;Klára;Ursula;Laura;A;100
+4;1;Földrajz;Mi a Föld legnagyobb kontinense terület szerint?;Afrika;Dél-Amerika;Ázsia;Európa;C;100
+5;1;Film;Hogy hívják Shrek párját?;Phoebe;Fiona;Bella;Sarah;B;100
+6;1;Biológia;Melyik szervünk része a pupilla?;Boka;Könyök;Szem;Agy;C;100
+7;1;Mitológia;Melyik várost vették be a monda szerint egy faló segítségével?;Athén;Trója;Spárta;Róma;B;100
+8;1;Kémia;Mi a szén vegyjele?;C;S;Sr;Ra;A;100
+9;1;Biológia;Hány lába van egy póknak?;6;4;10;8;D;100
+10;1;Gasztronómia;Melyik országból származik a nápolyi pizza?;Spanyolország;Görögország;Olaszország;Franciaország;C;100
+11;2;Földrajz;Melyik hazai település látnivalója a Tagore sétány?;Balatonfüred;Keszthely;Siófok;Fertőd;A;200
+12;2;Történelem;Melyik évben omlott le a berlini fal?;1991;1989;1961;1979;B;200
+13;2;Földrajz;Oroszlány melyik vármegyében található?;Fejér;Komárom-Esztergom;Heves;Békés;B;200
+14;2;Gasztronómia;Mi a köszméte?;Eper;Ribizli;Málna;Egres;D;200
+15;2;Földrajz;Milyen irányba mozog jellemzően a hegyi gleccser?;Véletlenszerűen;A Nap felé;Felfelé a lejtőn;Lefelé a lejtőn;D;200
+16;2;Történelem;Mi volt Mandela dél-afrikai elnök közismert keresztneve?;Robert;Nelson;James;Nathan;B;200
+17;2;Földrajz;Melyik két folyó találkozásánál fekszik Tokaj?;Duna és Rába;Sajó és Hernád;Körös és Tisza;Bodrog és Tisza;D;200
+18;2;Földrajz;Az USA melyik államában található Las Vegas?;Iowa;Kalifornia;Ohio;Nevada;D;200
+19;2;Informatika;Hány bitből áll egy bájt?;8;32;16;4;A;200
+20;2;Gasztronómia;Melyik ország hagyományos étele a kimcsi?;Japán;India;Korea;Thaiföld;C;200
+21;3;Irodalom;Hány testőr szerepel Rejtő Jenő A három testőr Afrikában című regényének központi csapatában?;3;7;5;4;D;300
+22;3;Földrajz;Melyik országban található Angkor templomegyüttese?;Vietnám;Thaiföld;Kambodzsa;Mianmar;C;300
+23;3;Sport;Melyik város rendezte az 1980. évi nyári olimpiát?;Stockholm;München;Amszterdam;Moszkva;D;300
+24;3;Földrajz;Hol húzódik a Dinári-hegység?;Balkán-félszigeten;Ibériai-félszigeten;Skandináv-félszigeten;Yucatán-félszigeten;A;300
+25;3;Nyelvészet;Mit jelent az affektál szó?;Figyelmesen viselkedik;Mesterkélten viselkedik;Mérsékelten viselkedik;Határozottan viselkedik;B;300
+26;3;Történelem;Melyik eseményre készült a Szabadság híd?;1896-os millenniumi ünnepségek;Buda és Pest egyesítése;1956-os forradalom;1945-ös újjáépítés;A;300
+27;3;Művészet;Melyik képet festette Rembrandt?;Mona Lisa;Mária kútja Názáretben;Éjjeli őrjárat;Budavár visszavétele;C;300
+28;3;Informatika;Melyik magyar tudós nevéhez fűződik a tárolt programú számítógépek klasszikus architektúrája?;Gábor Dénes;Szent-Györgyi Albert;Neumann János;Kempelen Farkas;C;300
+29;3;Zene;Melyik Mozart szerzeménye?;A sevillai borbély;Figaro házassága;Porgy és Bess;Bohémélet;B;300
+30;3;Sport;Hány játékos lehet egy kézilabdacsapatból egyszerre a pályán teljes létszám esetén?;5;6;8;7;D;300
+31;4;Zene;Melyik zenemű szerzője Gioachino Rossini?;Tell Vilmos;Befejezetlen szimfónia;A varázsfuvola;Peer Gynt-szvit;A;400
+32;4;Nyelvészet;Melyik nyelvből ered a magyar paprika szó?;Román;Török;Szerb-horvát;Német;C;400
+33;4;Filozófia;Ki nem ókori görög filozófus?;Seneca;Szókratész;Arisztotelész;Platón;A;400
+34;4;Csillagászat;Mi a fotoszféra?;A Nap mágneses tere;A Nap légkörének legkülső rétege;A Nap magja;A Nap látható felszíne;D;400
+35;4;Földrajz;Milyen állat latin nevéből származik a Kanári-szigetek neve a hagyományos magyarázat szerint?;Kígyó;Kutya;Énekesmadár;Majom;B;400
+36;4;Történelem;Hány év telt el a százéves háború kezdete és vége között?;116;100;72;95;A;400
+37;4;Jog;Hány tagú a magyar Alkotmánybíróság az Alaptörvény szerint?;15;40;36;28;A;400
+38;4;Történelem;Hol koronázták magyar királlyá Ferenc Józsefet?;Székesfehérvári koronázótemplom;Mátyás-templom;Parlament;Esztergomi bazilika;B;400
+39;4;Logika;Melyik szám következik a számsorban: 2, 6, 12, 20, 30, ...?;42;36;44;40;A;400
+40;4;Informatika;Ki alkotta meg a Python programozási nyelvet?;Guido van Rossum;Dennis Ritchie;Tim Berners-Lee;James Gosling;A;400
+41;5;Földrajz;Hol található a MacDonnell-hegység?;Új-Zéland;Dél-Amerika;Ausztrália;Skócia;C;500
+42;5;Irodalom;Kihez ment feleségül Boncza Berta Ady Endre halála után?;Jókai Mór;Márffy Ödön;Rippl-Rónai József;Móricz Zsigmond;B;500
+43;5;Zene;Mi a címe Huszka Jenő Lebstück Máriáról szóló operettjének?;Lili bárónő;Vitéz Mária;A víg özvegy;Mária főhadnagy;D;500
+44;5;Zene;Mi Madonna énekesnő születési neve?;Maria Isabella Rossi;Maria Regina Ricci;Madonna Louise Ciccone;Madonna Emilia Russo;C;500
+45;5;Történelem;Ki ölte meg Erzsébet királynét Svájcban?;Dimitri Tsafendas;Lee Harvey Oswald;Gavrilo Princip;Luigi Lucheni;D;500
+46;5;Film;Melyik nem Mel Brooks által rendezett film?;Robin Hood, a fuszeklik fejedelme;Indiana Jones és az utolsó kereszteslovag;Drakula halott és élvezi;Űrgolyhók;B;500
+47;5;Történelem;Melyik évben került vissza Magyarországra a Szent Jobb a második világháború után?;1978;1948;1956;1945;D;500
+48;5;Csillagászat;Melyik bolygónak van főként porszemcsékből álló halvány gyűrűrendszere?;Mars;Merkúr;Jupiter;Vénusz;C;500
+49;5;Kémia;Melyik kémiai elem vegyjele a W?;Volfrám;Vanádium;Titán;Molibdén;A;500
+50;5;Történelem;Melyik béke zárta le 1648-ban a harmincéves háborút?;Augsburgi vallásbéke;Vesztfáliai béke;Utrechti béke;Versailles-i béke;B;500
