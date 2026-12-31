@@ -1,3 +1,16 @@
+def nev_letezik(nev,fajlnev="topista.txt"):
+    with open(fajlnev, "a" , encoding="utf-8"):
+        pass
+    with open(fajlnev, "r", encoding="utf-8") as fajl:
+        for sor in fajl:
+            sor = sor.strip()
+        if sor != "":
+            adatok = sor.split(":")
+        if adatok[0].lower() == nev.lower():
+            return True
+    return False
+
+
 def kerdesek_betoltese(fajlnev="kerdesek.txt"):
     kerdesek = []
     with open(fajlnev, "r", encoding="utf-8") as fajl:
